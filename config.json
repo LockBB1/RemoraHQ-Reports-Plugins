@@ -1,0 +1,17 @@
+{
+  "name": "RemoraHQ - Reports",
+  "shortName": "remoraReports",
+  "version": "0.1.0",
+  "description": "RemoraHQ Reports plugin. Channel for aggregated reports: agent health, audit summary, session history, custom. v0.1.0 ships the channel + empty stubs; real aggregations land in 0.1.1+.",
+  "hasAdminPanel": false,
+  "homepage": "https://github.com/lockbb1/RemoraHQ-Reports-Plugins",
+  "changelogUrl": "https://github.com/lockbb1/RemoraHQ-Reports-Plugins/releases",
+  "configUrl": "https://raw.githubusercontent.com/lockbb1/RemoraHQ-Reports-Plugins/main/config.json",
+  "downloadUrl": "https://github.com/lockbb1/RemoraHQ-Reports-Plugins/archive/refs/heads/main.zip",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lockbb1/RemoraHQ-Reports-Plugins.git"
+  },
+  "meshCentralCompat": ">=1.1.56",
+  "versionHistoryUrl": "https://api.github.com/repos/lockbb1/RemoraHQ-Reports-Plugins/tags"
+}

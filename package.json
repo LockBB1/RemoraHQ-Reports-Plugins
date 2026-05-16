@@ -1,0 +1,14 @@
+{
+  "name": "remorahq-reports-plugins",
+  "version": "0.1.0",
+  "description": "RemoraHQ Reports MeshCentral plugin",
+  "main": "remoraReports.js",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lockbb1/RemoraHQ-Reports-Plugins.git"
+  },
+  "engines": {
+    "meshcentral": ">=1.1.56"
+  }
+}
