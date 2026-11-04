@@ -18,7 +18,7 @@ page. Fourth member of the `RemoraHQ - *` plugin family.
 **v0.1.0** ships the wire channel + empty stubs for all four datasets. The
 RemoraHQ UI continues to derive Agent Health from the live `useAgents()`
 query, so the page never goes blank — the plugin just doesn't *augment*
-yet. Real aggregations land in **0.1.1+**:
+yet. The following aggregations are planned; no delivery version or date is established:
 
 - `agentHealth` — online% and uptime computed from `node.lastConnectTime`
   windowed over `[from, to]`.
@@ -28,9 +28,10 @@ yet. Real aggregations land in **0.1.1+**:
 
 ## Wire protocol
 
-All actions accept optional `{ from, to }` ISO-date range. Empty/missing
-range = "everything available". Replies echo `tag`/`responseid` for
-correlation, success returns `{ result:'ok', rows: <Row[]> }`.
+Optional `{ from, to }` is reserved for a future date-range contract. Current
+`0.1.0` stubs do not read or validate these fields and always return
+`{ result:'ok', rows: [] }`; an empty reply does not mean the available history
+was queried. Replies echo `tag`/`responseid` for correlation.
 
 | Action | Reply rows |
 |--------|------------|
